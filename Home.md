@@ -2,7 +2,7 @@
 
 [Edugeek GDPR Forum ](http://www.edugeek.net/forums/data-protection-information-handling/)
 
-## School Suppliers GDPR Progress
+## School Suppliers GDPR Responses
 
 Supplier List/Email template: [Edugeek Crowdsource information on suppliers thread](http://www.edugeek.net/forums/data-protection-information-handling/188142-crowdsourcing-information-suppliers-can-you-help-4.html)
 
