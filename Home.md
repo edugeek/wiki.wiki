@@ -1,8 +1,11 @@
 # GDPR
 
-Edugeek Forum on GDPR: http://www.edugeek.net/forums/data-protection-information-handling/
+[Edugeek GDPR Forum ](http://www.edugeek.net/forums/data-protection-information-handling/)
 
-Edugeek Post on crowdsourcing information on suppliers: http://www.edugeek.net/forums/data-protection-information-handling/188142-crowdsourcing-information-suppliers-can-you-help-4.html
+## School Suppliers GDPR Progress
+
+[Edugeek Crowdsource information on suppliers thread](http://www.edugeek.net/forums/data-protection-information-handling/188142-crowdsourcing-information-suppliers-can-you-help-4.html)
+
 
 ## History
 
