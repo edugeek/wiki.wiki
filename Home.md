@@ -4,8 +4,9 @@
 
 ## School Suppliers GDPR Progress
 
-[Edugeek Crowdsource information on suppliers thread](http://www.edugeek.net/forums/data-protection-information-handling/188142-crowdsourcing-information-suppliers-can-you-help-4.html)
+Supplier List/Email template: [Edugeek Crowdsource information on suppliers thread](http://www.edugeek.net/forums/data-protection-information-handling/188142-crowdsourcing-information-suppliers-can-you-help-4.html)
 
+Supplier Responses: Initial email to suppliers sent.
 
 ## History
 
