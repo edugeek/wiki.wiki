@@ -9,7 +9,7 @@ Supplier List/Email template: [Edugeek Crowdsource information on suppliers thre
 Supplier Responses: Initial emails being sent to suppliers.
 
 [TextAnyWhere](TextAnyWhere)
-[GLAssessment](GL Assessment)
+[GL Assessment](GLAssessment)
 
 ## History
 
