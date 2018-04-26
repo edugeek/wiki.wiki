@@ -8,6 +8,8 @@ Supplier List/Email template: [Edugeek Crowdsource information on suppliers thre
 
 Supplier Responses: Initial emails being sent to suppliers.
 
+[TextAnyWhere](TextAnyWhere)
+
 ## History
 
 25/04/2018: Emails are being sent to suppliers identified by schools in the thread/google doc, with the template shared in the thread last week. This is an initial holding page, and will be updated as replies from suppliers are received
