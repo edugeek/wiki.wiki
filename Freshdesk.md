@@ -1,0 +1,3 @@
+Thank you for the questions you have sent through to us regarding our accordance with GDPR. Our updated Data Handling Agreement is due to go out to schools next week, where most of the information you need is covered. However I will consider the questions raised and come back to you with any additional answers.
+
+So that you are aware, we take our responsibilities very seriously to ensure the security of data we process in the provision of our services to schools and we are keeping our schools informed of the steps we are taking throughout this process. We are registered with the Information Commissioner's Office and are working in line with the current Data Protection Act to ensure that standards continue to be met. 
