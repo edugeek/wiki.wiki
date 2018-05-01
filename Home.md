@@ -18,6 +18,7 @@ Supplier Responses: Initial emails being sent to suppliers.
 * [SOCS](Socs)
 * [OTrack](OTrack)
 * [ClickView](Clickview)
+* [Papercut](https://www.papercut.com/kb/Main/GDPR/)
 
 ## History
 
