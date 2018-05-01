@@ -2,4 +2,4 @@ There's been a lot of news recently concerning the EU General Data Protection Re
 
 ClickView customers should have confidence that ClickView’s handling of personal data will comply with the GDPR when it comes into effect. As part of our work in support of the upcoming changes to EU data protection law, we have prepared the following article:
 
-[ClickView + GDPR](http://info.clickviewapp.com/E050G0RUIYk0t00E1q06t0b)
+[ClickView + GDPR](https://www.clickview.co.uk/gdpr)
