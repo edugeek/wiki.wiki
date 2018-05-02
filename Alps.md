@@ -1,0 +1,3 @@
+The rules surrounding how we access, store and use data under the Data Protection Act (1998) (DPA) will change with the introduction of the new General Data Protection Regulations (GDPR) in May 2018.
+
+At Alps, we are taking steps to prepare for GDPR now, to ensure compliance with the new legislation in time for May 2018. Our GDPR [compliance statement](https://alps-va.co.uk/WPT/wp-content/uploads/2018/03/2018-GDPR-Statement-finalv2.pdf) will answer many of the questions you have, and we will keep you informed of any further updates over the coming months.
