@@ -22,7 +22,7 @@ Supplier Responses: Initial emails being sent to suppliers.
 * [ClassCharts](ClassCharts)
 * [Alps](Alps)
 * [SISRA](Sisra)
-* [CEM](CEM - Durham)
+* [CEM - Durham](CEM)
 
 ## History
 
